@@ -46,8 +46,8 @@ points despite taking 20× longer to train. Full reasoning is in
 
 ```bash
 # 1. Clone
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/azentrix-fullstack-task1.git
-cd azentrix-fullstack-task1
+git clone https://github.com/KATAMONI-ABHISHEK-GOUD13/sentiment-classifier-from-scratch.git
+cd sentiment-classifier-from-scratch
 
 # 2. (recommended) virtual environment
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
@@ -64,6 +64,9 @@ pip install -r requirements.txt
 ---
 
 ## Usage
+
+The sample data is included, but trained models are not. Run training below before using inference.
+
 
 ### Train & compare both models
 ```bash
